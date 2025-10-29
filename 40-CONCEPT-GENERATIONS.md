@@ -21,15 +21,29 @@
 
 ## 4.4 GENERATED CONCEPTS
 ### DESIGN 1
+![WhatsApp Image 2025-10-29 at 8 56 04 PM](https://github.com/user-attachments/assets/a59d167a-55e0-4a72-8899-57aedf72b461)
 
 
 
 ### DESIGN 2
 
+<img width="907" height="671" alt="image" src="https://github.com/user-attachments/assets/ffb6db34-3cfd-4b79-b685-e7c1e0595115" />
 
 
 ### DESIGN 3
+<img width="1183" height="587" alt="image" src="https://github.com/user-attachments/assets/e8450de4-2c02-4949-a51b-05cb6957107c" />
 
 
 
 ### DESIGN 4
+
+<img width="1062" height="735" alt="image" src="https://github.com/user-attachments/assets/fadcf019-c8a0-4793-9875-8ff7cd83f443" />
+
+
+
+### DESIGN 5
+<img width="968" height="697" alt="image" src="https://github.com/user-attachments/assets/878bde10-0ca5-40ff-be29-da8ae1c1b7f8" />
+
+
+### DESIGN 6
+<img width="972" height="557" alt="image" src="https://github.com/user-attachments/assets/4f95f156-4c27-469e-95e7-a2622ca5ed97" />
