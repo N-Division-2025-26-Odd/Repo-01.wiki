@@ -59,7 +59,7 @@ ZOORONICS
 Design an interactive, engaging, reliable robo-fox .Which is aesthetically pleasing and evoke the sense of animal, portable and user-friendly .The robot mimics quadrapet idea with the theme zootronics .It has indication unit and avoid obstacle both manually and autonomously, attaining stability by operational on smooth surface and can access command through web.
 
 ## 3.4 IDENTIFY CONSREAINTS
-|SL.NO|CONSREAINTS|
+|SL.NO|CONTRAINTS|
 |-----|-----------|
 |01|Weight must be under 1.5kg.|
 |02|Height must be under 1.5 ft.|
