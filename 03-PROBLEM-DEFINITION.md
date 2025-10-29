@@ -42,7 +42,7 @@ ZOORONICS
 |07|Power supply|Two 3.7V 18650 li-on batteries|
 |08|Protability|Light weighted body|
 
-## 3.3 OBECTIVIES
+## 3.3 IDENTIFY CLIENTS OBECTIVIES
 |SL.NO.|OBJECTIVES|
 |------|----------|
 |1.|The robo-fox should be interactive and engaging|
@@ -54,4 +54,36 @@ ZOORONICS
 |7.|The machine should avoid obstacle both manually and autonomously|
 |8.|The machine should access command through web|
 
+
+### PROBLEM DEFINITION VERSION 1.1
+Design an interactive, engaging, reliable robo-fox .Which is aesthetically pleasing and evoke the sense of animal, portable and user-friendly .The robot mimics quadrapet idea with the theme zootronics .It has indication unit and avoid obstacle both manually and autonomously, attaining stability by operational on smooth surface and can access command through web.
+
+## 3.4 IDENTIFY CONSREAINTS
+|SL.NO|CONSREAINTS|
+|-----|-----------|
+|01|Weight must be under 1.5kg.|
+|02|Height must be under 1.5 ft.|
+|03|Battery life must be at least 3 hours of continuous operation.|
+|04|The robot must be able to move and maneuver on a flat surface (or uneven terrain,)|
+|05|Total component cost should not exceed ₹ 5,000|
+|06|Materials used should be safe and durable.|
+|07|It should have rechargeable battery|
+
+### PROBLEM DEFINITION VERSION 1.2
+Design an interactive, engaging, reliable robo-fox.Which is aesthetically pleasing and evoke the sense of animal, portable and user-friendly .The robot mimics quadrapet idea with the theme zootronics.It has indication unit and avoid obstacle bothmanually and autonomously, attaining stability by operational on smooth surface and can access command through web. It can function as a mobile companion in at home enviorment. that robot must be under 1kg ,run for at least 3 hours on single charge, and be built with a budget of ruppes 5,000
+
+## 3.5 ESTABLISH FUNCTIONS 
+|SL.NO|FUNCTIONS|
+|-----|---------|
+|01|Robo-fox uses four legs for primary locomotion|
+|02|Robo-fox can show mechanism of walking|
+|03|Robo-fox can perform forward and backward motion|
+|04|Robo-fox can rotate its head|
+|05|Robo-fox can move left and right|
+|06|Robo-fox can sit and stand |
+|07|Robo-fox can sense obstacles|
+
+
+### PROBLEM  DEFINATION VERSION 1.3
+Design an interactive, engaging, reliable robo-fox.Which is aesthetically pleasing and evoke the sense of animal, portable and user-friendly .The robot mimics quadrapet idea with the theme zootronics.It has indication unit and avoid obstacle bothmanually and autonomously, attaining stability by operational on smooth surface and can access command through web. It can function as a mobile companion in at home enviorment. that robot must be under 1kg ,run for at least 3 hours on single charge, and be built with a budget of ruppes 5,000.  Robo fox uses four legs for locomotion, and can show mechanism of walking, and can perform forward and backward motion. the machine can rotate it's head, can move left and right. Can sit and stand and can avoid obstacle. 
 
