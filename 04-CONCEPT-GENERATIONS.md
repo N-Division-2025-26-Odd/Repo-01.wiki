@@ -12,8 +12,8 @@
 |09|DETECTS HEAT|
 
 ## 4.2 FUNCTION TREE
+<img width="1257" height="492" alt="image" src="https://github.com/user-attachments/assets/b6a91ea0-2466-46b1-a745-079db704ff35" />
 
- 
 
 ## 4.3 MORPHOLOGICAL CHART 
  
