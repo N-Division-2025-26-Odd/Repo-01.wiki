@@ -8,4 +8,6 @@
 |Cost|7|datum|+|+|+|-|-|
 |Score(+)||0|42|30|35|36|34
 |Score(-)||0|0|0|0|7|7|
-|Total||0|42|30|35|29|27
+|Total||0|42|30|35|29|27|
+
+## 5.1 JUSTIFICATIONS FOR SCORE GIVEN 
