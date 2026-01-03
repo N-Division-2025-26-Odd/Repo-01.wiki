@@ -11,197 +11,50 @@
 |Total||0|42|30|35|29|27|
 
 ## 5.1 JUSTIFICATIONS FOR SCORE GIVEN 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<style>
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        font-family: Arial, sans-serif;
-        font-size: 14px;
-        color: #333;
-    }
-    th {
-        background-color: #f2f2f2;
-        text-align: left;
-        padding: 10px;
-        border-bottom: 1px solid #ddd;
-        font-weight: bold;
-    }
-    td {
-        padding: 8px;
-        border-bottom: 1px solid #eee;
-        vertical-align: top;
-    }
-    tr:hover {
-        background-color: #f9f9f9;
-    }
-    .design-col {
-        text-align: center;
-        vertical-align: middle;
-        font-weight: bold;
-        background-color: #fafafa;
-        width: 80px;
-    }
-    .objective-col {
-        width: 100px;
-    }
-    .score-col {
-        width: 100px;
-        text-align: center;
-    }
-</style>
-</head>
-<body>
+![WhatsApp Image 2026-01-03 at 10 05 20 AM](https://github.com/user-attachments/assets/1608e99d-db5f-4318-ac99-33ec7d6b7719)
+<img width="1608" height="232" alt="image" src="https://github.com/user-attachments/assets/d822f2e0-6cc8-44f3-b0c7-180b996d5e57" />
 
-<table>
-    <thead>
-        <tr>
-            <th>Design No.</th>
-            <th>Objective</th>
-            <th>Score allotted</th>
-            <th>Justification for score give</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td rowspan="5" class="design-col">1</td>
-            <td>Safety</td>
-            <td></td>
-            <td>0 datum</td>
-        </tr>
-        <tr>
-            <td>Design</td>
-            <td></td>
-            <td>0 datum</td>
-        </tr>
-        <tr>
-            <td>Portability</td>
-            <td></td>
-            <td>0 datum</td>
-        </tr>
-        <tr>
-            <td>Interactive</td>
-            <td></td>
-            <td>0 datum</td>
-        </tr>
-        <tr>
-            <td>Cost</td>
-            <td></td>
-            <td>0 datum</td>
-        </tr>
+## 5.2 SELECTED DESIGN 
+![WhatsApp Image 2026-01-03 at 10 50 44 AM](https://github.com/user-attachments/assets/4afc06cb-1284-4d66-afe9-e642cb787880)
 
-        <tr>
-            <td rowspan="5" class="design-col">2</td>
-            <td>Safety</td>
-            <td></td>
-            <td>+ stable and safe, low risk of falling or pinch.</td>
-        </tr>
-        <tr>
-            <td>Design</td>
-            <td></td>
-            <td>+ jansen mechanisam for leg and 1 sevo motor for head and tail for rotation</td>
-        </tr>
-        <tr>
-            <td>Portability</td>
-            <td></td>
-            <td>+ Small with low motor count ,light and compact.</td>
-        </tr>
-        <tr>
-            <td>Interactive</td>
-            <td></td>
-            <td>+ Limited to simple forward/turn movement, and head rotation ,tail movement</td>
-        </tr>
-        <tr>
-            <td>Cost</td>
-            <td></td>
-            <td>Low motor count keeps the bill of materials low.</td>
-        </tr>
+##  5.3 PRODUCT ARCHITECTURE
 
-        <tr>
-            <td rowspan="5" class="design-col">3</td>
-            <td>Safety</td>
-            <td></td>
-            <td>`+ 1 wheels per leg stable and safe, low risk of falling or pinch.</td>
-        </tr>
-        <tr>
-            <td>Design</td>
-            <td></td>
-            <td>`+ 1 wheel per each leg ,head rotation and tail movment ( simple design)</td>
-        </tr>
-        <tr>
-            <td>Portability</td>
-            <td></td>
-            <td>`+ Small with low motor count ,light and compact.</td>
-        </tr>
-        <tr>
-            <td>Interactive</td>
-            <td></td>
-            <td>`+ Limited to simple forward/turn movement, and head rotation and tail rotation</td>
-        </tr>
-        <tr>
-            <td>Cost</td>
-            <td></td>
-            <td>`++ Low motor count (, 4 wheels, 1steeper motor 1 dc motor) keeps the bill of materials low.</td>
-        </tr>
+### 5.3.1 FUNCTION CLUSTERING
+<img width="815" height="408" alt="image" src="https://github.com/user-attachments/assets/0b93b617-6bd3-460d-b7d1-b567d4d616a1" />
 
-        <tr>
-            <td rowspan="5" class="design-col">4</td>
-            <td>Safety</td>
-            <td></td>
-            <td>`+ a balanced design, with low risk</td>
-        </tr>
-        <tr>
-            <td>Design</td>
-            <td></td>
-            <td>`+ Good balance allowing for natural movement with fewer components.</td>
-        </tr>
-        <tr>
-            <td>Portability</td>
-            <td></td>
-            <td>`+ Medium weight/size</td>
-        </tr>
-        <tr>
-            <td>Interactive</td>
-            <td></td>
-            <td>`++ provides good interaction allowing for natural movement like fox</td>
-        </tr>
-        <tr>
-            <td>Cost</td>
-            <td></td>
-            <td>`+ less motor count because of jansens mechanisam less expensive</td>
-        </tr>
+### 5.3.2 SUBSYSTEMS
+|SL.No|SUBSYSTEM|
+|-----|---------|
+|1|Head|
+|2|Base|
+|3|Limbs|
+|4|Tail|
 
-        <tr>
-            <td rowspan="5" class="design-col">5</td>
-            <td>Safety</td>
-            <td class="score-col">`+</td>
-            <td>2 servo per legs and one servo motor per head and tail,with low risk</td>
-        </tr>
-        <tr>
-            <td>Design</td>
-            <td class="score-col">`++</td>
-            <td>Good balance design with very diifrent design compare to design 1,2,3,4,6 allowing natural movements by linka</td>
-        </tr>
-        <tr>
-            <td>Portability</td>
-            <td class="score-col">`+</td>
-            <td>overall less weight (using 3d printed materials ) mediumto high weight|/size due to 10 servo motor</td>
-        </tr>
-        <tr>
-            <td>Interactive</td>
-            <td class="score-col">`+</td>
-            <td>as compared to 1,2,3,4 more interactive and advance</td>
-        </tr>
-        <tr>
-            <td>Cost</td>
-            <td class="score-col">`+</td>
-            <td>cost is under the budget</td>
-        </tr>
-    </tbody>
-</table>
+### 5.3.3 INTERACTION BETWEEN SUBSYSTEMS
 
-</body>
-</html>
+|SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
+|-----------|-----------|-----------|-----------|
+|Spatial|no|no|no|
+|Data|no|no|yes|
+|Material|no|no|no|
+
+
+|SUBSYSTEM 2|SUBSYSTEM 1|SUBSYSTEM 3|SUBSYSTEM 4|
+|-----------|-----------|-----------|-----------|
+|Spatial|no|yes|no|
+|Data|no|no|no|
+|Material|no|no|no|
+
+
+|SUBSYSTEM 3|SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 4|
+|-----------|-----------|-----------|-----------|
+|Spatial|no|no|no|
+|Data|no|no|no|
+|Material|no|no|no|
+
+
+|SUBSYSTEM 4|SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|
+|-----------|-----------|-----------|-----------|
+|Spatial|-|-|-|
+|Data|yes|no|no|
+|Material|no|no|no|
