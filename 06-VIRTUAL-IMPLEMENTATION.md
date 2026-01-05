@@ -18,17 +18,26 @@
 
 # 6.2 3D MODELLING
 ##  6.2.1 Leg parts 
+![WhatsApp Image 2026-01-05 at 4 42 47 PM](https://github.com/user-attachments/assets/baff7d80-4cb3-4999-9e7e-09bc3b113cb4)
 
 ## 6.2.2 Leg
 ![WhatsApp Image 2026-01-03 at 12 38 42 PM](https://github.com/user-attachments/assets/eec28caf-1464-403c-a8b0-1ed75a7dc52f)
  
-
 ## 6.2.3 Body base 
+<img width="1917" height="1023" alt="image" src="https://github.com/user-attachments/assets/35f34899-b18b-44e3-831e-601de48f195d" />
 
 ## 6.2.4 Body top
+<img width="1913" height="1030" alt="image" src="https://github.com/user-attachments/assets/b369d2a1-0393-49b3-85d3-a05f4051c0d6" />
 
-## 6.2.5 Whole Body
+## 6.2.5 Head 
+![WhatsApp Image 2026-01-05 at 8 34 06 PM](https://github.com/user-attachments/assets/4b7edf2b-048c-41ca-92bf-5f79c0f6fe5f)
 
-## 6.2.6 Head 
+## 6.2.6 Tail
+<img width="1915" height="987" alt="image" src="https://github.com/user-attachments/assets/c40af1f8-5d94-4c37-8a5e-6176391ea0f2" />
 
-## 6.2.7 Tail
+# 6.3 CIRCUIT DIAGRAM
+
+# 6.4 FLOW CHART
+
+# 6.5 BILL OF MATERIALS 
+
