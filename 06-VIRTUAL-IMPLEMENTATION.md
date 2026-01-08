@@ -36,7 +36,9 @@
 <img width="1915" height="987" alt="image" src="https://github.com/user-attachments/assets/c40af1f8-5d94-4c37-8a5e-6176391ea0f2" />
 
 # 6.3 CIRCUIT DIAGRAM
+![WhatsApp Image 2025-12-27 at 12 06 17 PM](https://github.com/user-attachments/assets/0adc8636-f69f-403d-a65a-72585e6faae9)
 
 # 6.4 FLOW CHART
- 
+![WhatsApp Image 2026-01-05 at 9 03 07 PM](https://github.com/user-attachments/assets/833b83c9-d36e-434c-ad8b-8bbb169cbec0)
+
 
