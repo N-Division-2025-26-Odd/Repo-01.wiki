@@ -11,8 +11,8 @@
 |Total||0|42|30|35|29|27|
 
 ## 5.1 JUSTIFICATIONS FOR SCORE GIVEN 
-<img width="1602" height="497" alt="image" src="https://github.com/user-attachments/assets/4207ff88-a9b8-4dbb-a6f8-2220f2fdcfea" />
-<img width="1606" height="522" alt="image" src="https://github.com/user-attachments/assets/7f333f93-eefd-44ca-8f7c-5d66117821eb" />
+<img width="1290" height="842" alt="image" src="https://github.com/user-attachments/assets/f071f8ac-8a13-418f-a34f-05d0251708ba" />
+
 
 ## 5.2 SELECTED DESIGN 
 ![WhatsApp Image 2026-01-03 at 10 50 44 AM](https://github.com/user-attachments/assets/4afc06cb-1284-4d66-afe9-e642cb787880)
