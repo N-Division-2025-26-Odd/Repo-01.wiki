@@ -26,8 +26,8 @@
 * 1 x BO Motor (Stall Current): approx 0.6 A
 * 1 x Servo Motor (Peak Current): approx 0.5A
 * Ultrasonic Sensor & Logic:approx 0.1A
-1. Total Peak Current = 0.6 + 0.5 + 0.1 = 1.2A
-1. Selection: Based on the power value calculations, a 12V - 2A Adapter is suitable to run the motors and logic components with a safe current margin.
+3. Total Peak Current = 0.6 + 0.5 + 0.1 = 1.2A
+4. Selection: Based on the power value calculations, a 12V - 2A Adapter is suitable to run the motors and logic components with a safe current margin.
 
 
 
